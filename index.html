@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maze Dream · Gobbo</title>
+<meta name="description" content="Testi delle canzoni dei Maze Dream per il palco">
+<meta name="theme-color" content="#0b0814">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>
+  // Tema scelto applicato subito, prima di disegnare la pagina (predefinito: scuro)
+  try {
+    var t = (JSON.parse(localStorage.getItem('mazedream.v1') || '{}').settings || {}).theme;
+    document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+  } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ Elenco ============ -->
+<section id="listView">
+  <header class="top">
+    <div class="titlebar">
+      <h1 class="brand"><img src="icons/icon.svg" alt="" width="34" height="34"><span>Maze Dream</span></h1>
+      <div class="tools">
+        <button class="icon fullBtn" type="button" title="Schermo intero" aria-label="Schermo intero"></button>
+        <button class="icon themeBtn" type="button" title="Tema chiaro/scuro" aria-label="Tema"></button>
+      </div>
+    </div>
+    <nav class="tabs">
+      <a href="#/" data-page="songs">Canzoni</a>
+      <a href="#/scalette" data-page="sets">Scalette</a>
+    </nav>
+  </header>
+
+  <div id="songsPage" class="page">
+    <input id="q" type="search" placeholder="Cerca titolo, artista o testo…" autocomplete="off" spellcheck="false" aria-label="Cerca">
+    <div id="songList"></div>
+  </div>
+
+  <div id="setsPage" class="page" hidden>
+    <div class="setbar">
+      <select id="setSel" aria-label="Scaletta"></select>
+      <button id="setNew" type="button" class="btn">+ Nuova</button>
+      <button id="setRen" type="button" class="btn">Rinomina</button>
+      <button id="setDel" type="button" class="btn danger">Elimina</button>
+    </div>
+    <button id="setPlay" type="button" class="btn play">&#9654; Inizia dalla prima</button>
+    <ol id="setItems" class="setitems"></ol>
+    <h2 class="sub">Aggiungi alla scaletta</h2>
+    <div id="setAdd"></div>
+  </div>
+
+  <p class="foot"><span id="offline"></span></p>
+</section>
+
+<!-- ============ Gobbo ============ -->
+<section id="viewer" hidden>
+  <header id="vbar" class="vbar">
+    <button id="back" class="icon" type="button" title="Elenco (Esc)" aria-label="Torna all'elenco">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="vtitle"><span id="vpos"></span><span id="vname"></span></div>
+    <span id="clock" class="clock"></span>
+    <button id="smaller" class="icon txt" type="button" title="Carattere più piccolo (−)" aria-label="Carattere più piccolo">A&minus;</button>
+    <button id="bigger" class="icon txt" type="button" title="Carattere più grande (+)" aria-label="Carattere più grande">A+</button>
+    <button id="fitBtn" class="icon txt wide" type="button" title="Adatta allo schermo (F)" aria-pressed="true">Adatta</button>
+    <button id="scrollBtn" class="icon" type="button" title="Scorrimento automatico (S)" aria-label="Scorrimento automatico" aria-pressed="false"></button>
+    <input id="speed" type="range" min="1" max="10" step="1" value="3" title="Velocità di scorrimento" aria-label="Velocità di scorrimento">
+    <button class="icon fullBtn" type="button" title="Schermo intero" aria-label="Schermo intero"></button>
+    <button class="icon themeBtn" type="button" title="Tema chiaro/scuro" aria-label="Tema"></button>
+  </header>
+
+  <main id="stage">
+    <div id="sheet">
+      <h2 id="stitle"></h2>
+      <p id="smeta"></p>
+      <div id="lyrics"></div>
+    </div>
+  </main>
+
+  <nav id="vnav" class="vnav">
+    <button id="prev" type="button"><span class="arrow">&#9664;</span><span class="nm"></span></button>
+    <button id="next" type="button"><span class="nm"></span><span class="arrow">&#9654;</span></button>
+  </nav>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
