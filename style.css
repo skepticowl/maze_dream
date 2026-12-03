@@ -1,31 +1,37 @@
 /* Maze Dream · gobbo. Niente "gap" nei flex e niente :is()/:where(): deve
    funzionare anche su Firefox 52 (tablet Android 4). */
 
+/* Tema "Notte al neon": blu notte profondo, ciano elettrico per titoli e comandi,
+   violetto per i ritornelli, verde menta per le sezioni. */
 :root, [data-theme="dark"] {
-  --bg: #0b0814;
-  --bg2: #17112a;
-  --line: #2c2347;
-  --fg: #f4f1fb;
-  --dim: #a59cc0;
-  --accent: #b18cff;     /* viola: titoli, pulsanti attivi */
-  --chorus: #ffd166;     /* giallo: ritornelli */
-  --section: #6fdde8;    /* azzurro: etichette delle sezioni */
-  --bold: #ff9ec7;       /* rosa: parti in grassetto */
+  --bg: #070b18;
+  --bg2: #111933;
+  --line: #1f2b4d;
+  --fg: #eef2ff;
+  --dim: #8e9bc4;
+  --accent: #42d6f5;     /* ciano: titoli, pulsanti attivi */
+  --onaccent: #04131c;   /* testo sopra il ciano */
+  --chorus: #b69cff;     /* violetto: ritornelli */
+  --section: #7fe3b8;    /* verde menta: etichette delle sezioni */
+  --bold: #ffe27a;       /* giallo: parti in grassetto */
   --danger: #ff6b81;
   --shadow: rgba(0, 0, 0, .6);
+  --glow: 0 0 .5em rgba(66, 214, 245, .45);
 }
 [data-theme="light"] {
-  --bg: #ffffff;
-  --bg2: #f1edf9;
-  --line: #d9d1ea;
-  --fg: #111018;
-  --dim: #5d5674;
-  --accent: #6a3fd1;
-  --chorus: #8a5a00;
-  --section: #00707c;
-  --bold: #b0185c;
+  --bg: #f6f8ff;
+  --bg2: #e7ecfb;
+  --line: #ccd5f0;
+  --fg: #0d1330;
+  --dim: #56608a;
+  --accent: #0077a8;
+  --onaccent: #ffffff;
+  --chorus: #5b2bc4;
+  --section: #0b7a55;
+  --bold: #8a5a00;
   --danger: #c2183a;
-  --shadow: rgba(40, 20, 80, .18);
+  --shadow: rgba(20, 30, 80, .18);
+  --glow: none;
 }
 
 * { box-sizing: border-box; }
@@ -58,7 +64,7 @@ button { cursor: pointer; }
 .btn.danger { color: var(--danger); }
 .btn.play {
   display: block; width: 100%; margin: 6px 0 14px; padding: 14px;
-  background: var(--accent); color: #fff; border: 0; font-weight: 700; font-size: 19px;
+  background: var(--accent); color: var(--onaccent); border: 0; font-weight: 700; font-size: 19px;
 }
 .btn.play[disabled] { opacity: .4; }
 
@@ -66,7 +72,7 @@ button { cursor: pointer; }
 #listView { max-width: 760px; margin: 0 auto; padding: 0 14px 40px; }
 .top { padding-top: 8px; }
 .titlebar { display: flex; align-items: center; justify-content: space-between; }
-.brand { display: flex; align-items: center; margin: 4px 0; font-size: 26px; letter-spacing: .5px; }
+.brand { display: flex; align-items: center; margin: 4px 0; font-size: 26px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); text-shadow: var(--glow); }
 .brand img { margin-right: 10px; border-radius: 8px; }
 .tools { display: flex; }
 .tabs { display: flex; border-bottom: 1px solid var(--line); margin: 6px 0 12px; }
@@ -149,22 +155,23 @@ button { cursor: pointer; }
 #stage { padding: 60px 18px 70px; }
 .bare #stage { padding-top: 8px; padding-bottom: 8px; }
 #sheet { margin: 0 auto; }
-#stitle { margin: 0 0 .1em; font-size: 1.25em; line-height: 1.15; color: var(--accent); }
+#stitle { margin: 0 0 .1em; font-size: 1.25em; line-height: 1.15; color: var(--accent); text-shadow: var(--glow); letter-spacing: .02em; }
 #smeta { margin: 0 0 .6em; color: var(--dim); font-size: .62em; }
 #smeta:empty { display: none; }
 #smeta b { color: var(--fg); font-weight: 600; }
 #smeta span { margin-right: 1.4em; display: inline-block; }
 
-#lyrics { line-height: 1.28; }
+#lyrics { line-height: 1.28; margin-top: .9em; } /* spazio tra il titolo e la prima strofa */
 .fit #lyrics {
   -moz-column-fill: auto; column-fill: auto;
   -moz-column-gap: 1.6em; column-gap: 1.6em;
   -moz-column-rule: 1px solid var(--line); column-rule: 1px solid var(--line);
 }
-.sec { margin: 0 0 .55em; padding-left: .45em; border-left: .12em solid transparent; -webkit-column-break-inside: avoid; page-break-inside: avoid; break-inside: avoid; }
+.sec { margin: 0 0 1.1em; padding-left: .5em; border-left: .2em solid transparent; -webkit-column-break-inside: avoid; page-break-inside: avoid; break-inside: avoid; }
 .sec.chorus { border-left-color: var(--chorus); }
-.sec.chorus .ln { color: var(--chorus); }
-.sec.solo .ln { color: var(--dim); font-style: italic; }
+.sec.chorus .ln { color: var(--fg); } /* testo del ritornello bianco: il violetto solo per etichetta e riga */
+/* nel solo il testo resta normale: il corsivo è solo quello scritto nel documento Word */
+.ln i { font-style: italic; }
 .lab {
   display: block; color: var(--section); font-size: .5em; font-weight: 700;
   letter-spacing: .12em; text-transform: uppercase; line-height: 1.6;
@@ -172,12 +179,13 @@ button { cursor: pointer; }
 .sec.chorus .lab { color: var(--chorus); }
 .ln { white-space: pre-wrap; -moz-tab-size: 4; tab-size: 4; min-height: 1em; }
 .ln.blank { min-height: .5em; }
-.ln b { color: var(--bold); }
+.ln b { font-weight: inherit; color: inherit; } /* i grassetti del docx restano come il resto del testo */
 .rep {
   display: inline-block; margin-left: .35em; padding: 0 .35em; border-radius: .3em;
   font-size: .7em; font-weight: 700; vertical-align: .1em;
   background: var(--bg2); color: var(--accent); border: 1px solid var(--line);
 }
+.lab .rep { font-size: 1.4em; letter-spacing: 0; vertical-align: .05em; } /* ×2 accanto a CHORUS grande come quello nel testo */
 .endmark { margin-top: 1em; color: var(--dim); font-size: .55em; letter-spacing: .3em; text-align: center; }
 
 #toast {

@@ -177,7 +177,7 @@
           if (!inName) {
             var hit = null;
             s.text.split('\n').some(function (ln) {
-              if (fold(ln).indexOf(q) !== -1) { hit = ln.replace(/\*\*/g, ''); return true; }
+              if (fold(ln).indexOf(q) !== -1) { hit = ln.replace(/\*/g, ''); return true; }
               return false;
             });
             if (!hit) return;
@@ -262,6 +262,7 @@
   // ---------------------------------------------------------------- testo della canzone
   function inline(s) {
     return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+      .replace(/\*([^*]+)\*/g, '<i>$1</i>')  // *corsivo*, come nel documento Word
       .replace(/\s*\(?\s*[x×]\s?(\d+)\s*\)?\s*$/i, function (m, n) { return ' <span class="rep">&times;' + n + '</span>'; });
   }
   function secClass(label) {
@@ -275,6 +276,8 @@
     function start(label, rest) {
       if (open) out += '</div>';
       out += '<div class="sec ' + secClass(label) + '">';
+      // le strofe non hanno etichetta: basta lo spazio tra le sezioni
+      if (/^(verse|strofa)\b/i.test(label) && !rest) label = '';
       if (label) out += '<span class="lab">' + esc(label) + (rest ? ' ' + inline(rest).trim() : '') + '</span>';
       open = true;
     }

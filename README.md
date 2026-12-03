@@ -75,10 +75,12 @@ Someday I'll know
 - Le righe `Chiave: valore` subito sotto (Artista, Accordi, Tonalità, BPM,
   Note) compaiono sotto il titolo; sono tutte facoltative.
 - `[Qualcosa]` inizia una sezione. Quelle con *Chorus*/*Ritornello* sono
-  evidenziate, *Solo*/*Strumentale* in grigio corsivo. Testo dopo la parentesi
+  evidenziate (etichetta e riga violetta); le etichette *Verse*/*Strofa* non
+  si mostrano. Testo dopo la parentesi
   (`[Chorus] x2`) resta nell'etichetta.
 - `x2`, `x 4`, `(x2)` in fondo a una riga diventano il badge ×2.
-- `**parole**` = evidenziate (rosa).
+- `*parole*` = corsivo (come nel documento Word). `**parole**` (grassetto nel
+  Word) resta nel file ma nell'app appare normale.
 - **Originali**: `canzoni/originali/NN - Titolo.txt` (il numero è solo
   l'ordine del documento Word: nell'app le canzoni sono in ordine alfabetico).
 - **Cover**: `canzoni/cover/Artista - Titolo.txt` (oppure una riga

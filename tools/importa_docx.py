@@ -9,7 +9,8 @@ Come legge il documento:
   (o è la prima del documento);
 - se il titolo finisce con degli accordi tra quadre ("Meant to be [Am-C-F]")
   diventano la riga "Accordi:";
-- le parti in grassetto dentro il testo restano in grassetto (**così**).
+- le parti in grassetto dentro il testo restano in grassetto (**così**),
+  quelle in corsivo in corsivo (*così*).
 
 Ogni canzone diventa "NN - Titolo.txt" (NN = ordine nel documento). I file
 già presenti con lo stesso titolo vengono sovrascritti; gli altri restano.
@@ -26,11 +27,18 @@ ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / 'canzoni' / 'originali'
 
 
-def is_bold(rpr):
+IT_OPEN, IT_CLOSE = '\x01', '\x02'  # segni provvisori del corsivo
+
+
+def is_on(rpr, tag):
     if rpr is None:
         return False
-    b = rpr.find(W + 'b')
-    return b is not None and b.get(W + 'val') not in ('0', 'false')
+    e = rpr.find(W + tag)
+    return e is not None and e.get(W + 'val') not in ('0', 'false')
+
+
+def is_bold(rpr):
+    return is_on(rpr, 'b')
 
 
 def paragraphs(path):
@@ -48,6 +56,8 @@ def paragraphs(path):
                     text += '\t'
                 elif x.tag in (W + 'br', W + 'cr'):
                     text += '\n'
+            if text and is_on(r.find(W + 'rPr'), 'i'):
+                text = IT_OPEN + text + IT_CLOSE  # corsivo: segnato qui, diventa *...* in to_line
             if text:
                 runs.append((bold, text))
         yield runs
@@ -77,11 +87,17 @@ def to_line(runs):
             out += lead + '**' + t.strip() + '**' + trail
         else:
             out += t
+    # corsivo: pezzi vicini uniti, spazi fuori dagli asterischi
+    out = out.replace(IT_CLOSE + IT_OPEN, '')
+    out = re.sub(IT_OPEN + r'(\s*)', lambda m: m.group(1) + IT_OPEN, out)
+    out = re.sub(r'(\s*)' + IT_CLOSE, lambda m: IT_CLOSE + m.group(1), out)
+    out = out.replace(IT_OPEN + IT_CLOSE, '')
+    out = out.replace(IT_OPEN, '*').replace(IT_CLOSE, '*')
     return out.rstrip()
 
 
 def plain(runs):
-    return clean(''.join(t for _, t in runs)).strip()
+    return clean(''.join(t for _, t in runs)).replace(IT_OPEN, '').replace(IT_CLOSE, '').strip()
 
 
 def split_songs(paras):

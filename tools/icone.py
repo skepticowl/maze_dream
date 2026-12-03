@@ -8,9 +8,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 OUT = Path(__file__).resolve().parent.parent / 'icons'
-BG_TOP, BG_BOT = (44, 22, 92), (11, 8, 20)
-RING = (177, 140, 255)
-STAR = (255, 209, 102)
+BG_TOP, BG_BOT = (20, 33, 77), (7, 11, 24)
+RING = (66, 214, 245)
+STAR = (182, 156, 255)
 # anelli: raggio (su 512) e varchi in gradi (inizio, fine), 0° = destra, senso orario
 RINGS = [
     (196, [(250, 290)]),
@@ -77,9 +77,9 @@ def png(size, scale=1.0, rounded=True):
 def svg():
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">',
              '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">'
-             '<stop offset="0" stop-color="#2c165c"/><stop offset="1" stop-color="#0b0814"/></linearGradient></defs>',
+             '<stop offset="0" stop-color="#14214d"/><stop offset="1" stop-color="#070b18"/></linearGradient></defs>',
              '<rect width="512" height="512" rx="97" fill="url(#g)"/>',
-             '<g fill="none" stroke="#b18cff" stroke-width="%d" stroke-linecap="round">' % WIDTH]
+             '<g fill="none" stroke="#42d6f5" stroke-width="%d" stroke-linecap="round">' % WIDTH]
     c = 256
     for r, gaps in RINGS:
         rr = r - WIDTH / 2
@@ -94,7 +94,7 @@ def svg():
             c + (r1 - WIDTH / 2) * math.cos(a), c + (r1 - WIDTH / 2) * math.sin(a),
             c + (r2 - WIDTH / 2) * math.cos(a), c + (r2 - WIDTH / 2) * math.sin(a)))
     parts.append('</g>')
-    parts.append('<path fill="#ffd166" d="M%s Z"/>' % ' L'.join('%.1f %.1f' % p for p in star_points(c, c, 34, 14)))
+    parts.append('<path fill="#b69cff" d="M%s Z"/>' % ' L'.join('%.1f %.1f' % p for p in star_points(c, c, 34, 14)))
     parts.append('</svg>')
     return ''.join(parts)
 
