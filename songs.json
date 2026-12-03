@@ -1,23 +1,22 @@
 {
  "band": "Maze Dream",
- "version": "b3464bc2d0",
+ "version": "3ad6fe813c",
  "songs": [
   {
-   "id": "o-sweet-california",
+   "id": "o-better-off-alone",
    "type": "originale",
-   "title": "Sweet California",
+   "title": "Better off alone",
    "artist": "Maze Dream",
-   "file": "canzoni/originali/01 - Sweet California.txt",
-   "text": "[Verse 1]\nFlying into San Diego look at Coronado Beach\nAnd all the sunsets there we shared, all the strolls along the hotel\nWhere Marylin was hanging out, take a picture with her tree\nThen let's jump on the cabrio again, oh Lord knows I miss\n\n[Chorus]\nSweet California x2\n\n[Verse 2]\nDriving on the 101, enjoy the view and don't stress son,\nStop a bit in Newport Beach, see the lifestyle of the rich\nSing to Phantom Planet band, see the surfers at the Wedge,\nThat's the life I wanna live, oh Lord knows I miss\n\n[Chorus]\nSweet California x2\nAnd sometimes when I sleep I dream of you\nAnd I wish that I never left / and I wish that we'll meet again\nSweet California\nOhhhhhh x2\nAnd sometimes when I sleep I dream of you\nAnd I wish that I never left / and I wish that we'll meet again\nSweet California\nOhhhhhh x4",
-   "chords": "C G Am F (E/F)"
+   "file": "canzoni/originali/06 - Better off alone.txt",
+   "text": "[Verse 1]\nI've been wondering how I am still alone\nCountless souls in the world, but none there to love.\nIs it me? Am I too difficult or a bore?\nIs it them? Are they too blind to see I'm more?\n\n[Chorus]\nSometimes I wish that this pain could be erased\nWake up in the morn with you right at my place\nBut thinking back about you cheating and the abuse\nMade me realize I'm better off alone\nAlone, I'm better off alone\n\n[Verse 2]\nI've been wondering if you're still alone\nOr did you fall in love with the one you left me for\nThought I'd be the last you'd kissed and made you smile,\nThought you'd be the one, the one for all my life\n\n[Chorus]\nSometimes I wish that this pain could be erased\nWake up in the morn with you right at my place\nBut thinking back about you cheating and the abuse\nMade me realize I'm better off alone\nAlone, I'm better off alone"
   },
   {
-   "id": "o-somebody-else",
+   "id": "o-live-in-me",
    "type": "originale",
-   "title": "Somebody Else",
+   "title": "Live in me",
    "artist": "Maze Dream",
-   "file": "canzoni/originali/02 - Somebody Else.txt",
-   "text": "[Verse 1]\nI loved you, I lost you\nI saw you with somebody else\nI hurt you, I hate you\nI hate me more than I can tell\n\n[Chorus]\nWhen every breath feels like the last I keep reliving my mistakes\nWhen I walk outside in the rain I can't feel anything but pain\n\n[Verse 2]\nI call you, I dream of you\nI wish that I could change the past\nI did wrong, I played you\nBut I deserve a second chance\n\n[Chorus]\nWhen every fire has burnt to ash my heart still beats for your every breath\nWhen every coal has turned to dust I place my hope in what will come next\n\n[SOLO]\nI loved you, I lost you\nI saw you with somebody else"
+   "file": "canzoni/originali/08 - Live in me.txt",
+   "text": "[Verse 1]\nWhen every light one day turned black\nNo hope, no praying could bring you back\nSo many lives so brave and kind\nCut short by hate, a rage so blind\n\n[Chorus]\nAnd all the things we planned to do\nSomehow from now I'll do without you\nAnd all the things we used to dream\nSomehow from now they'll live in me\n\n[Verse 2]\nYou had to move to a new place\nStart new again with a new pace\nFighting for women and equal rights\nInside of you a sun shined bright\n\n[Chorus]\nAnd all the things we planned to do\nI know from now I'll do without you\nAnd all the things we used to dream\nI know from now they'll live with me\n\n[Repeat chorus]"
   },
   {
    "id": "o-meant-to-be",
@@ -29,12 +28,37 @@
    "chords": "Am C F"
   },
   {
-   "id": "o-turn-back-time",
+   "id": "o-save-your-lies",
    "type": "originale",
-   "title": "Turn back time",
+   "title": "Save your lies",
    "artist": "Maze Dream",
-   "file": "canzoni/originali/04 - Turn back time.txt",
-   "text": "[Verse 1]\nI found, this pic of you today\nAnd it made me wonder why\nOur love has flown **away**\nAnd I can't help - but wish\nI wish that you had stayed\nInstead of leaving me\nSo cold and dead inside\n\n[Chorus] x2\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday\n\n[Verse 2]\nI call, the number that I have\nBut nothing seems to change\nGoes straight to your voice mail\nAnd I'm so tired to waste\nI wasted all this time\nThinking that you were mine\nMy soulmate, my best friend\n\n[Chorus]\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday x 4"
+   "file": "canzoni/originali/07 - Save your lies.txt",
+   "text": "[Verse 1]\nYou kept saying nothing's wrong\nBut l, I knew it all along\nCouldn't imagine the path you were taking,\nthe breath I was wasting\nCouldn't know that you were betraying,\nthe most sacred of all bonds\n\n[Chorus]\nWith your lies\nSave your lies\nFor your next love\n\n[Verse 2]\nYou kept saying you're alone\nNeed time, to figure out your own\nCouldn't imagine the advice you were taking,\nthe eyes you were chasing\nCouldn't know that you were betraying,\nthe most sacred of all bonds\n\n[Chorus]\nWith your lies\nSave your lies\nFor your next love"
+  },
+  {
+   "id": "o-somebody-else",
+   "type": "originale",
+   "title": "Somebody Else",
+   "artist": "Maze Dream",
+   "file": "canzoni/originali/02 - Somebody Else.txt",
+   "text": "[Verse 1]\nI loved you, I lost you\nI saw you with somebody else\nI hurt you, I hate you\nI hate me more than I can tell\n\n[Chorus]\nWhen every breath feels like the last I keep reliving my mistakes\nWhen I walk outside in the rain I can't feel anything but pain\n\n[Verse 2]\nI call you, I dream of you\nI wish that I could change the past\nI did wrong, I played you\nBut I deserve a second chance\n\n[Chorus]\nWhen every fire has burnt to ash my heart still beats for your every breath\nWhen every coal has turned to dust I place my hope in what will come next\n\n[SOLO]\nI loved you, I lost you\nI saw you with somebody else"
+  },
+  {
+   "id": "o-spacemen",
+   "type": "originale",
+   "title": "Spacemen",
+   "artist": "Maze Dream",
+   "file": "canzoni/originali/10 - Spacemen.txt",
+   "text": "[Verse 1]\nWhen we were kids, when we were young,\nSpace was our playground, the sky was fun\nRemember playing, up on the roof\nThrowing our rockets, we looked like goofs\n\n[Chorus]\nAnd every night we stayed up late\nGazed at the stars and dreamed that one day\nWe'd be like heroes\nFloating out in space\nSpacemen were heroes\nOf our childhood days\n\n[Verse 2]\nRemember mother, calling us for lunch?\nWhile we were busy, reading about Mars\nWe'd plan a mission in our little heads\nOur fate was clear then, we would be spacemen\n\n[Chorus]\nAnd every night we stayed up late\nGazed at the stars and dreamed that one day\nWe'd be like heroes\nFloating out in space\nSpacemen were heroes\nOf our childhood days\n\n[Verse 3]\nWe are both adults now, we are grown-ups,\nWe became astronauts, made it to the stars\nOur fate came true then, we worked hard for that\nFollow your dreams son, don't waste your chance\n\n[Chorus]\nAnd to this day we stay up late\nGaze at the stars and dream that someday\nOur sons will be heroes\nAnd they'll lead the way\nSpacemen are heroes\nShaping a new fate\n\nSpacemen are heroes\nWe could be heroes\nSpacemen are heroes\nShaping a new fate\nWe could be heroes\nShaping a new fate"
+  },
+  {
+   "id": "o-sweet-california",
+   "type": "originale",
+   "title": "Sweet California",
+   "artist": "Maze Dream",
+   "file": "canzoni/originali/01 - Sweet California.txt",
+   "text": "[Verse 1]\nFlying into San Diego look at Coronado Beach\nAnd all the sunsets there we shared, all the strolls along the hotel\nWhere Marylin was hanging out, take a picture with her tree\nThen let's jump on the cabrio again, oh Lord knows I miss\n\n[Chorus]\nSweet California x2\n\n[Verse 2]\nDriving on the 101, enjoy the view and don't stress son,\nStop a bit in Newport Beach, see the lifestyle of the rich\nSing to Phantom Planet band, see the surfers at the Wedge,\nThat's the life I wanna live, oh Lord knows I miss\n\n[Chorus]\nSweet California x2\nAnd sometimes when I sleep I dream of you\nAnd I wish that I never left / and I wish that we'll meet again\nSweet California\nOhhhhhh x2\nAnd sometimes when I sleep I dream of you\nAnd I wish that I never left / and I wish that we'll meet again\nSweet California\nOhhhhhh x4",
+   "chords": "C G Am F (E/F)"
   },
   {
    "id": "o-the-truman-show",
@@ -45,28 +69,12 @@
    "text": "[Verse 1]\nAnd what if everything we think\nbecomes reality,\nnot just a dream\nWhat would you do with such a gift?\nWould you get money,\nwould you get rich?\nAnd What if everything we see\nIs just an image of a dream\nInside the Truman show we live\nWhile there in the outside\nPeople stare and see\n\n[Solo]\n\n[Verse 2]\nAnd what if everything is fake\nYour job your neighbor,\nyour wife and kids\nInside the Truman show we live\nWhile there in the outside\nPeople stare and see\n\n[Chorus] x2\nEverything, everything you do\nEverything you feel\nEverything you think\nIs it real?"
   },
   {
-   "id": "o-better-off-alone",
+   "id": "o-turn-back-time",
    "type": "originale",
-   "title": "Better off alone",
+   "title": "Turn back time",
    "artist": "Maze Dream",
-   "file": "canzoni/originali/06 - Better off alone.txt",
-   "text": "[Verse 1]\nI've been wondering how I am still alone\nCountless souls in the world, but none there to love.\nIs it me? Am I too difficult or a bore?\nIs it them? Are they too blind to see I'm more?\n\n[Chorus]\nSometimes I wish that this pain could be erased\nWake up in the morn with you right at my place\nBut thinking back about you cheating and the abuse\nMade me realize I'm better off alone\nAlone, I'm better off alone\n\n[Verse 2]\nI've been wondering if you're still alone\nOr did you fall in love with the one you left me for\nThought I'd be the last you'd kissed and made you smile,\nThought you'd be the one, the one for all my life\n\n[Chorus]\nSometimes I wish that this pain could be erased\nWake up in the morn with you right at my place\nBut thinking back about you cheating and the abuse\nMade me realize I'm better off alone\nAlone, I'm better off alone"
-  },
-  {
-   "id": "o-save-your-lies",
-   "type": "originale",
-   "title": "Save your lies",
-   "artist": "Maze Dream",
-   "file": "canzoni/originali/07 - Save your lies.txt",
-   "text": "[Verse 1]\nYou kept saying nothing's wrong\nBut l, I knew it all along\nCouldn't imagine the path you were taking,\nthe breath I was wasting\nCouldn't know that you were betraying,\nthe most sacred of all bonds\n\n[Chorus]\nWith your lies\nSave your lies\nFor your next love\n\n[Verse 2]\nYou kept saying you're alone\nNeed time, to figure out your own\nCouldn't imagine the advice you were taking,\nthe eyes you were chasing\nCouldn't know that you were betraying,\nthe most sacred of all bonds\n\n[Chorus]\nWith your lies\nSave your lies\nFor your next love"
-  },
-  {
-   "id": "o-live-in-me",
-   "type": "originale",
-   "title": "Live in me",
-   "artist": "Maze Dream",
-   "file": "canzoni/originali/08 - Live in me.txt",
-   "text": "[Verse 1]\nWhen every light one day turned black\nNo hope, no praying could bring you back\nSo many lives so brave and kind\nCut short by hate, a rage so blind\n\n[Chorus]\nAnd all the things we planned to do\nSomehow from now I'll do without you\nAnd all the things we used to dream\nSomehow from now they'll live in me\n\n[Verse 2]\nYou had to move to a new place\nStart new again with a new pace\nFighting for women and equal rights\nInside of you a sun shined bright\n\n[Chorus]\nAnd all the things we planned to do\nI know from now I'll do without you\nAnd all the things we used to dream\nI know from now they'll live with me\n\n[Repeat chorus]"
+   "file": "canzoni/originali/04 - Turn back time.txt",
+   "text": "[Verse 1]\nI found, this pic of you today\nAnd it made me wonder why\nOur love has flown **away**\nAnd I can't help - but wish\nI wish that you had stayed\nInstead of leaving me\nSo cold and dead inside\n\n[Chorus] x2\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday\n\n[Verse 2]\nI call, the number that I have\nBut nothing seems to change\nGoes straight to your voice mail\nAnd I'm so tired to waste\nI wasted all this time\nThinking that you were mine\nMy soulmate, my best friend\n\n[Chorus]\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday\nIf I could turn back the time\nMaybe you'd still be mine\nIf I could turn back the time\nToday x 4"
   },
   {
    "id": "o-venice",
@@ -75,14 +83,6 @@
    "artist": "Maze Dream",
    "file": "canzoni/originali/09 - Venice.txt",
    "text": "[Verse 1]\nI loved to wonder through my town,\nat night when nobody is around,\nbut now I'm living on the wrong side of the ocean\nand I don't know If I'm ever... coming back.\n\n[Verse 2]\nAnother winter's passing by,\nwithout your fog I feel so dry\nsurfing in the ocean I can feel the beauty of California\nbut nevertheless you're in my mind.\n\n[Chorus]\nVenice, oh Venice, I dearly miss you,\nand I hope I'll see you soon\nVenice, oh Venice, why did I leave you?\nI hope one day we'll meet again\n\n[Verse 3]\nVenice is the place where I grew up,\nthe town of polenta and baccala'\nbut now I'm living on the wrong side of the ocean\nand I don't know If I'm ever coming back.\n\n[Verse 4]\nAnother summer is passing by,\nwithout your heat I feel so dry,\ncamping in the desert I observe the amazing Southern Cross\nbut nevertheless you're in my mind.\n\n[Chorus]\nVenice, oh Venice, I dearly miss you,\nand I hope I'll see you soon,\nVenice, oh Venice, why did I leave you?\nI hope one day we'll meet again,\n\nAnd we'll be together 'till the end."
-  },
-  {
-   "id": "o-spacemen",
-   "type": "originale",
-   "title": "Spacemen",
-   "artist": "Maze Dream",
-   "file": "canzoni/originali/10 - Spacemen.txt",
-   "text": "[Verse 1]\nWhen we were kids, when we were young,\nSpace was our playground, the sky was fun\nRemember playing, up on the roof\nThrowing our rockets, we looked like goofs\n\n[Chorus]\nAnd every night we stayed up late\nGazed at the stars and dreamed that one day\nWe'd be like heroes\nFloating out in space\nSpacemen were heroes\nOf our childhood days\n\n[Verse 2]\nRemember mother, calling us for lunch?\nWhile we were busy, reading about Mars\nWe'd plan a mission in our little heads\nOur fate was clear then, we would be spacemen\n\n[Chorus]\nAnd every night we stayed up late\nGazed at the stars and dreamed that one day\nWe'd be like heroes\nFloating out in space\nSpacemen were heroes\nOf our childhood days\n\n[Verse 3]\nWe are both adults now, we are grown-ups,\nWe became astronauts, made it to the stars\nOur fate came true then, we worked hard for that\nFollow your dreams son, don't waste your chance\n\n[Chorus]\nAnd to this day we stay up late\nGaze at the stars and dream that someday\nOur sons will be heroes\nAnd they'll lead the way\nSpacemen are heroes\nShaping a new fate\n\nSpacemen are heroes\nWe could be heroes\nSpacemen are heroes\nShaping a new fate\nWe could be heroes\nShaping a new fate"
   }
  ]
 }

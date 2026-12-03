@@ -185,7 +185,7 @@
           }
         }
         n++;
-        out += rowHtml(s, g[0] === 'originale' ? i + 1 : '', extra);
+        out += rowHtml(s, '', extra);
       });
       html += '<h2 class="group">' + g[1] + '<small>' + (q ? n + ' di ' + total : total) + '</small></h2>' +
         (out || '<p class="empty">' + (q ? 'Nessun risultato' : 'Ancora nessuna canzone') + '</p>');

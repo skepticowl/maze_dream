@@ -79,10 +79,10 @@ Someday I'll know
   (`[Chorus] x2`) resta nell'etichetta.
 - `x2`, `x 4`, `(x2)` in fondo a una riga diventano il badge ×2.
 - `**parole**` = evidenziate (rosa).
-- **Originali**: `canzoni/originali/NN - Titolo.txt`; il numero decide l'ordine
-  nell'elenco.
+- **Originali**: `canzoni/originali/NN - Titolo.txt` (il numero è solo
+  l'ordine del documento Word: nell'app le canzoni sono in ordine alfabetico).
 - **Cover**: `canzoni/cover/Artista - Titolo.txt` (oppure una riga
-  `Artista:` nel file). Ordinate per artista.
+  `Artista:` nel file). Anche queste in ordine alfabetico per titolo.
 - I file che iniziano con `_` sono ignorati (per nascondere una canzone).
 
 ### Aggiornare il sito

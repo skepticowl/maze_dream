@@ -19,8 +19,8 @@ Formato dei file .txt (UTF-8; vanno bene anche cp1252 e UTF-16):
   file ("03 - Titolo.txt" -> "Titolo"; per le cover "Artista - Titolo.txt").
 - Le righe "Chiave: valore" in cima (prima della prima riga vuota) sono le
   informazioni della canzone; tutto il resto è il testo.
-- Il numero davanti al nome del file ("03 - ") decide l'ordine nell'elenco e
-  non fa parte del titolo.
+- Le canzoni sono in ordine alfabetico per titolo; un eventuale numero davanti
+  al nome del file ("03 - ") viene ignorato.
 - I file che iniziano con "_" vengono ignorati.
 Solo libreria standard di Python.
 """
@@ -132,10 +132,8 @@ def main():
             if kind == 'cover' and not s['artist']:
                 warnings.append('%s: manca l\'artista (scrivi "Artista - Titolo.txt" o una riga "Artista:")' % s['file'])
             group.append(s)
-        if kind == 'originale':
-            group.sort(key=lambda s: (s['_order'] is None, s['_order'] or 0, fold(s['title'])))
-        else:
-            group.sort(key=lambda s: (fold(s['artist']), fold(s['title'])))
+        # ordine alfabetico per titolo (senza badare a maiuscole e accenti)
+        group.sort(key=lambda s: (fold(s['title']), fold(s['artist'])))
         songs.extend(group)
 
     seen = {}
