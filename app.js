@@ -360,7 +360,8 @@
   var fitsOnScreen = true;
   function availHeight() {
     var bare = document.body.classList.contains('bare');
-    return window.innerHeight - (bare ? 16 : 52 + 58 + 20);
+    // altezza vera delle barre (cambia tra tablet e telefono)
+    return window.innerHeight - (bare ? 16 : $('vbar').offsetHeight + $('vnav').offsetHeight + 24);
   }
   function setCols(n) {
     var ly = $('lyrics');

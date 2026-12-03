@@ -152,7 +152,7 @@ button { cursor: pointer; }
 .bare .vbar { transform: translateY(-100%); }
 .bare .vnav { transform: translateY(100%); }
 
-#stage { padding: 60px 18px 70px; }
+#stage { padding: 84px 18px 96px; }
 .bare #stage { padding-top: 8px; padding-bottom: 8px; }
 #sheet { margin: 0 auto; }
 #stitle { margin: 0 0 .1em; font-size: 1.25em; line-height: 1.15; color: var(--accent); text-shadow: var(--glow); letter-spacing: .02em; }
@@ -171,7 +171,9 @@ button { cursor: pointer; }
 .sec.chorus { border-left-color: var(--chorus); }
 .sec.chorus .ln { color: var(--fg); } /* testo del ritornello bianco: il violetto solo per etichetta e riga */
 /* nel solo il testo resta normale: il corsivo è solo quello scritto nel documento Word */
-.ln i { font-style: italic; }
+/* Il Firefox del tablet (52, Android 4) non ha corsivi senza grazie e non li simula:
+   lì si usa il corsivo del Droid Serif. Sui PC e telefoni recenti resta il font normale. */
+.ln i { font-style: italic; font-family: system-ui, -apple-system, "Segoe UI", "Droid Serif", Georgia, serif; }
 .lab {
   display: block; color: var(--section); font-size: .5em; font-weight: 700;
   letter-spacing: .12em; text-transform: uppercase; line-height: 1.6;
@@ -200,7 +202,33 @@ button { cursor: pointer; }
 
 video.awake { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 
+/* Pulsanti grandi: sul palco, sul tablet, si devono prendere al volo */
+.vbar { height: 72px; padding: 0 8px; }
+.vbar .icon { min-width: 60px; height: 60px; margin-left: 6px; border-radius: 12px; }
+.vbar .icon svg { width: 32px; height: 32px; }
+.vbar .icon.txt { font-size: 24px; }
+.vbar .icon.wide { font-size: 21px; padding: 0 14px; }
+.vtitle { font-size: 19px; }
+.clock { font-size: 23px; margin: 0 10px; }
+#speed { width: 140px; height: 40px; margin: 0 8px; }
+.vnav { height: 84px; }
+.vnav button { font-size: 21px; padding: 0 20px; }
+.vnav .arrow { font-size: 34px; margin: 0 14px; }
+.titlebar .icon { min-width: 56px; height: 56px; }
+.titlebar .icon svg { width: 28px; height: 28px; }
+.tabs a { font-size: 19px; padding: 14px; }
+
 @media (max-width: 640px) {
+  .vbar { height: 56px; padding: 0 4px; }
+  .vbar .icon { min-width: 42px; height: 46px; margin-left: 0; }
+  .vbar .icon svg { width: 24px; height: 24px; }
+  .vbar .icon.txt { font-size: 18px; }
+  .vbar .icon.wide { font-size: 15px; padding: 0 8px; }
+  .vtitle { font-size: 16px; }
+  .vnav { height: 64px; }
+  .vnav button { font-size: 17px; padding: 0 12px; }
+  .vnav .arrow { font-size: 24px; margin: 0 8px; }
+  #stage { padding-top: 64px; padding-bottom: 72px; }
   #speed, .clock { display: none; }
   .icon { min-width: 40px; margin-left: 0; }
   #stage { padding-left: 12px; padding-right: 12px; }
