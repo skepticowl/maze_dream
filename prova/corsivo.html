@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { background:#070b18; color:#eef2ff; font: 26px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 20px; }
+p { margin: 6px 0; }
+small { color: #8e9bc4; font-size: 15px; }
+</style></head><body>
+<p>1 stack app: <i>I loved to wonder</i> normale</p>
+<p style="font-family:Roboto">2 Roboto: <i>I loved to wonder</i> normale</p>
+<p style="font-family:sans-serif">3 sans-serif: <i>I loved to wonder</i> normale</p>
+<p style="font-family:'Droid Sans'">4 Droid Sans: <i>I loved to wonder</i> normale</p>
+<p style="font-family:'Droid Serif'">5 Droid Serif: <i>I loved to wonder</i> normale</p>
+<p style="font-family:serif">6 serif: <i>I loved to wonder</i> normale</p>
+<p>7 oblique: <span style="font-style:oblique">I loved to wonder</span> normale</p>
+<p style="font-family:Arial">8 Arial: <i>I loved to wonder</i></p>
+<p style="font-family:'Helvetica Neue'">9 Helvetica Neue: <i>I loved to wonder</i></p>
+<p style="font-family:'Clear Sans'">10 Clear Sans: <i>I loved to wonder</i></p>
+<p style="font-family:'Fira Sans'">11 Fira Sans: <i>I loved to wonder</i></p>
+<p><small id="out"></small></p>
+<script>
+var i = document.querySelector('i');
+var cs = getComputedStyle(i);
+document.getElementById('out').textContent = 'fontStyle=' + cs.fontStyle + ' family=' + cs.fontFamily + ' UA=' + navigator.userAgent + ' dpr=' + window.devicePixelRatio + ' w=' + innerWidth;
+</script>
+</body></html>
