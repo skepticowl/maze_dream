@@ -213,7 +213,8 @@ video.awake { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opac
 #speed { width: 140px; height: 40px; margin: 0 8px; }
 .vnav { height: 84px; }
 .vnav button { font-size: 21px; padding: 0 20px; }
-.vnav .arrow { font-size: 34px; margin: 0 14px; }
+.vnav .arrow { font-size: 34px; margin: 0 14px; display: flex; }
+.vnav .arrow svg { width: 38px; height: 38px; }
 .titlebar .icon { min-width: 56px; height: 56px; }
 .titlebar .icon svg { width: 28px; height: 28px; }
 .tabs a { font-size: 19px; padding: 14px; }
@@ -228,6 +229,7 @@ video.awake { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opac
   .vnav { height: 64px; }
   .vnav button { font-size: 17px; padding: 0 12px; }
   .vnav .arrow { font-size: 24px; margin: 0 8px; }
+  .vnav .arrow svg { width: 28px; height: 28px; }
   #stage { padding-top: 64px; padding-bottom: 72px; }
   #speed, .clock { display: none; }
   .icon { min-width: 40px; margin-left: 0; }
