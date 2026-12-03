@@ -35,8 +35,9 @@ Nel canzoniere ci sono due sezioni:
     e ↓ scorrono e, arrivati in fondo, passano alla canzone dopo (PagSu e ↑ al
     contrario). Esc torna all'elenco, `F` Adatta, `S` scorrimento, `B` barre,
     `+`/`-` carattere.
-  - Ritornelli in giallo con la riga a sinistra, etichette delle sezioni in
-    azzurro, ripetizioni (`x2`) come piccolo badge, orologio in alto.
+  - Ritornelli segnati dall'etichetta CHORUS e da una riga violetta a sinistra
+    (il testo resta bianco), strofe senza etichetta, ripetizioni (`x2`) come
+    piccolo badge.
   - Lo **schermo resta acceso** mentre il gobbo è aperto (Wake Lock; sul
     Firefox vecchio con un video invisibile, che parte al primo tocco).
   - Pulsante **schermo intero** e tema scuro (predefinito, per il palco) o chiaro.

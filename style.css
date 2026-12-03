@@ -130,7 +130,6 @@ button { cursor: pointer; }
 #vpos { color: var(--accent); font-weight: 700; margin-right: 8px; }
 #vpos:empty { display: none; }
 #vname { overflow: hidden; text-overflow: ellipsis; color: var(--dim); }
-.clock { color: var(--dim); font-variant-numeric: tabular-nums; margin: 0 6px; font-size: 18px; }
 #speed { width: 90px; margin: 0 4px; }
 .vnav {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 5;
@@ -209,7 +208,6 @@ video.awake { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opac
 .vbar .icon.txt { font-size: 24px; }
 .vbar .icon.wide { font-size: 21px; padding: 0 14px; }
 .vtitle { font-size: 19px; }
-.clock { font-size: 23px; margin: 0 10px; }
 #speed { width: 140px; height: 40px; margin: 0 8px; }
 .vnav { height: 84px; }
 .vnav button { font-size: 21px; padding: 0 20px; }
@@ -231,7 +229,7 @@ video.awake { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opac
   .vnav .arrow { font-size: 24px; margin: 0 8px; }
   .vnav .arrow svg { width: 28px; height: 28px; }
   #stage { padding-top: 64px; padding-bottom: 72px; }
-  #speed, .clock { display: none; }
+  #speed { display: none; }
   .icon { min-width: 40px; margin-left: 0; }
   #stage { padding-left: 12px; padding-right: 12px; }
 }

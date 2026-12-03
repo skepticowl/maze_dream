@@ -543,14 +543,6 @@
     e.preventDefault();
   });
 
-  // ---- orologio (per i tempi del concerto)
-  function tick() {
-    var d = new Date();
-    $('clock').textContent = d.getHours() + ':' + ('0' + d.getMinutes()).slice(-2);
-  }
-  tick();
-  setInterval(tick, 15000);
-
   // ---------------------------------------------------------------- navigazione
   function route() {
     var h = location.hash.replace(/^#\/?/, '');
